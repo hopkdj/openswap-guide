@@ -22,6 +22,8 @@ This runbook covers what actually breaks, in the order it breaks, with commands 
 
 ## Debian 12 vs 13: What Actually Changed
 
+![Debian 13 Trixie upgrade](/img/screenshots/debian-trixie-upgrade.jpg "Debian 12 to Debian 13 Trixie upgrade runbook")
+
 | Component | Debian 12 (Bookworm) | Debian 13 (Trixie) | Upgrade impact |
 |---|---|---|---|
 | Kernel | 6.1 LTS | 6.12 LTS | Reboot required; check out-of-tree modules |
